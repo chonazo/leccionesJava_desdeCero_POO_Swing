@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report name" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c9eba306-b03d-401a-85c5-a690923bbd6a">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[SELECT
+     profesionales.`id` AS profesionales_id,
+     profesionales.`nombre` AS profesionales_nombre,
+     profesionales.`edad` AS profesionales_edad,
+     profesionales.`pais` AS profesionales_pais,
+     profesionales.`correo_electronico` AS profesionales_correo_electronico,
+     profesionales.`telefono` AS profesionales_telefono,
+     profesionales.`facultad` AS profesionales_facultad,
+     profesionales.`genero` AS profesionales_genero
+FROM
+     `profesionales` profesionales]]>
+	</queryString>
+	<field name="profesionales_id" class="java.lang.Integer"/>
+	<field name="profesionales_nombre" class="java.lang.String"/>
+	<field name="profesionales_edad" class="java.lang.Integer"/>
+	<field name="profesionales_pais" class="java.lang.String"/>
+	<field name="profesionales_correo_electronico" class="java.lang.String"/>
+	<field name="profesionales_telefono" class="java.lang.Integer"/>
+	<field name="profesionales_facultad" class="java.lang.String"/>
+	<field name="profesionales_genero" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="95" y="5" width="292" height="54" uuid="f484a20f-197d-471d-ab5c-ae8162094b04"/>
+				<textElement>
+					<font fontName="Arial Black" size="24"/>
+				</textElement>
+				<text><![CDATA[Reporte de Ingenieros]]></text>
+			</staticText>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="440" y="59" width="100" height="20" uuid="36723101-05d9-49a1-b737-02f1ce2f1398"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="23" splitType="Stretch">
+			<staticText>
+				<reportElement x="22" y="2" width="100" height="20" uuid="2357dcc4-601c-4770-a8fe-ab0971851f9a"/>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="157" y="2" width="100" height="20" uuid="8ede4235-b5a5-4ad0-aaff-a49b60db092f"/>
+				<text><![CDATA[Nombre]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="287" y="2" width="100" height="20" uuid="63e3184f-c8bd-444f-a238-faa601e1b2e8"/>
+				<text><![CDATA[Edad]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="440" y="2" width="100" height="20" uuid="6aac50e9-713b-4bbb-9e9a-ea9c1fbacff7"/>
+				<text><![CDATA[Pais]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="26" splitType="Stretch">
+			<textField>
+				<reportElement x="22" y="0" width="100" height="20" uuid="be9de6a9-2d02-43dc-9b98-25ebc71ff109"/>
+				<textFieldExpression><![CDATA[$F{profesionales_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="157" y="0" width="100" height="20" uuid="f5e7372f-cb80-48f8-b1a6-072cea8e3ed8"/>
+				<textFieldExpression><![CDATA[$F{profesionales_nombre}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="287" y="0" width="100" height="20" uuid="c18b0980-e574-4b7c-93c6-8cb240595bb5"/>
+				<textFieldExpression><![CDATA[$F{profesionales_edad}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="440" y="0" width="100" height="20" uuid="cfcd2a90-c916-4225-bda2-678e8eaa9c9f"/>
+				<textFieldExpression><![CDATA[$F{profesionales_pais}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch">
+			<textField>
+				<reportElement x="222" y="13" width="100" height="20" uuid="fabb11b6-ffa9-443a-8e31-b90c074ac0eb"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

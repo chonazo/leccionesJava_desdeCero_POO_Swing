@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<concesionario>
+    <coches>
+        <coche>
+            <matricula>111AAA</matricula>
+            <marca>Audi</marca>
+            <precio>30000</precio>
+        </coche>
+    </coches>
+   
+    <coches>
+        <coche>
+            <matricula>222BBB</matricula>
+            <marca>VMW</marca>
+            <precio>25000</precio>
+        </coche>
+    </coches>
+    <coches>
+        <coche>
+            <matricula>333CCC</matricula>
+            <marca>toyota</marca>
+            <precio>20000</precio>
+        </coche>
+    </coches>
+</concesionario>
